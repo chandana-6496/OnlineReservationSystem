@@ -139,7 +139,7 @@ public class Libary {
 		        }
 		    }
 
-		    // 📚 View Books
+	
 		    static void viewBooks() {
 		        if (books.isEmpty()) {
 		            System.out.println("No books available.");
@@ -154,7 +154,7 @@ public class Libary {
 		        }
 		    }
 
-		    // 🔍 Search Book
+	
 		    static void searchBook() {
 		        System.out.print("Enter book name: ");
 		        String name = sc.next();
@@ -168,7 +168,6 @@ public class Libary {
 		        System.out.println("Book not found!");
 		    }
 
-		    // 📖 Issue Book
 		    static void issueBook() {
 		        System.out.print("Enter Book ID: ");
 		        int id = sc.nextInt();
@@ -183,7 +182,7 @@ public class Libary {
 		        System.out.println("Book not available!");
 		    }
 
-		    // 🔁 Return Book
+		   
 		    static void returnBook() {
 		        System.out.print("Enter Book ID: ");
 		        int id = sc.nextInt();
